@@ -2,7 +2,7 @@
 
 |Sr.No|Name|Branch|Hobbies|Photo|
 |-----|----|------|-------|-----|
-|1|Akshata Dudhani|Chem.Eng|Listening songs,Traveling|
+|1|Akshata Dudhani|Chem.Eng|Listening songs,Traveling|![](https://github.com/GROUP-01/acitivty-1/blob/main/Akshata.jfif)|
 |2|Darshan Karalinganavar|Mech.Eng|Listining Music,Reading|
 |3|Prashant Patil|Civil.Eng|Listining Music,Riding|
 |4|Bhimasha Chougala|Civil.Eng|Listining Music,Dancing|
