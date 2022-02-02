@@ -1,4 +1,4 @@
-# Introduction to my Team Members
+# INTRODUCTION TO MY TEAM MEMBERS 
 
 |Sr.No|Name|Branch|Hobbies|Photo|
 |-----|----|------|-------|-----|
